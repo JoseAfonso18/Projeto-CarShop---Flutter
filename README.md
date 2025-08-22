@@ -151,8 +151,8 @@ dependencies:
 
 ## 🎓 Disciplina
 
-**Desenvolvimento Mobile com Dart e Flutter**  
-**Professor**: [Nome do Professor]  
+**DSWM IV TA (2025-2)**  
+**Professor**: Giovane Galvão  
 **Período**: 6º Período  
 **Semestre**: 2025.2
 
@@ -165,8 +165,8 @@ dependencies:
 ## 📅 Cronograma
 
 - **Entrega Parcial 1**: 22/08/2025 ✅
-- **Entrega Parcial 2**: [Data] 🔄
-- **Apresentação Final**: [Data] 📋
+- **Entrega Parcial 2**: 05/09/2025 🔄
+- **Apresentação Final**: 13/09/2025 📋
 
 
 **Car Shop** - Controle de Estoque para Lojas de Veículos 🚗
